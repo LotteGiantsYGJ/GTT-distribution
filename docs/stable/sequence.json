@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "authority": "operator-aid-only",
   "channel": "stable",
-  "highestPublishedSequence": 44217395342,
+  "highestPublishedSequence": 46546580322,
   "history": [
     {
       "sequence": 40803719639,
@@ -75,8 +75,14 @@
       "version": "1.1.6",
       "tag": "gtt-v1.1.6-s44217395342",
       "manifestUrl": "https://github.com/LotteGiantsYGJ/GTT-distribution/releases/download/gtt-v1.1.6-s44217395342/update-manifest.json"
+    },
+    {
+      "sequence": 46546580322,
+      "version": "1.1.7",
+      "tag": "gtt-v1.1.7-s46546580322",
+      "manifestUrl": "https://github.com/LotteGiantsYGJ/GTT-distribution/releases/download/gtt-v1.1.7-s46546580322/update-manifest.json"
     }
   ],
-  "latestVersion": "1.1.6",
-  "latestTag": "gtt-v1.1.6-s44217395342"
+  "latestVersion": "1.1.7",
+  "latestTag": "gtt-v1.1.7-s46546580322"
 }
